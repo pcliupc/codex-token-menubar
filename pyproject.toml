@@ -1,6 +1,6 @@
 [project]
 name = "codex-token-menubar"
-version = "0.1.0"
+version = "0.2.0"
 description = "Local Codex token usage dashboard with CLI and tray UI."
 readme = "README.md"
 requires-python = ">=3.12"
