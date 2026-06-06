@@ -1,0 +1,14 @@
+.DS_Store
+.pytest_cache/
+.ruff_cache/
+.venv/
+.tmp_codex*/
+__pycache__/
+*.py[cod]
+*.spec
+
+build/
+dist/
+
+src/*.egg-info/
+src/codex_token_menubar.egg-info/

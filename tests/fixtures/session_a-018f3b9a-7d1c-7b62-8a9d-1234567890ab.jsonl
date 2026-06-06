@@ -1,0 +1,6 @@
+{"timestamp":"2026-06-05T09:00:00Z","payload":{"type":"task_started"}}
+{"timestamp":"2026-06-05T09:01:00Z","payload":{"type":"token_count","info":{"last_token_usage":{"input_tokens":10,"cached_input_tokens":2,"output_tokens":3,"total_tokens":15},"total_token_usage":{"input_tokens":10,"cached_input_tokens":2,"output_tokens":3,"total_tokens":15}}}}
+{"timestamp":"2026-06-05T09:01:30Z","payload":
+{"timestamp":"2026-06-05T09:02:00Z","payload":{"type":"token_count","info":{"last_token_usage":{"input_tokens":7,"cached_input_tokens":0,"output_tokens":2,"total_tokens":9},"total_token_usage":{"input_tokens":17,"cached_input_tokens":2,"output_tokens":5,"total_tokens":24}}}}
+{"timestamp":"2026-06-05T10:00:00Z","payload":{"type":"task_started"}}
+{"timestamp":"2026-06-05T10:01:00Z","payload":{"type":"token_count","info":{"last_token_usage":{"input_tokens":5,"cached_input_tokens":1,"output_tokens":1,"total_tokens":6},"total_token_usage":{"input_tokens":22,"cached_input_tokens":3,"output_tokens":6,"total_tokens":30}}}}

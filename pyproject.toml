@@ -1,0 +1,39 @@
+[project]
+name = "codex-token-menubar"
+version = "0.1.0"
+description = "Local Codex token usage dashboard with CLI and tray UI."
+readme = "README.md"
+requires-python = ">=3.12"
+license = "MIT"
+dependencies = [
+    "PySide6>=6.8",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pyinstaller>=6.20",
+    "pytest>=8.3",
+    "pytest-qt>=4.4",
+    "ruff>=0.15",
+]
+
+[project.urls]
+Homepage = "https://github.com/pcliupc/codex-token-usage"
+Repository = "https://github.com/pcliupc/codex-token-usage"
+
+[project.scripts]
+codex-token-menubar = "codex_token_menubar.cli:main"
+codex-token-menubar-ui = "codex_token_menubar.ui.tray:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+codex_token_menubar = ["assets/icons/*"]
