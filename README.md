@@ -94,11 +94,63 @@ Build a macOS app bundle:
 ./scripts/build_macos.sh
 ```
 
+macOS build output:
+
+```text
+dist/Codex Token Usage.app
+```
+
+Use the macOS app:
+
+1. Open `dist/`
+2. Double-click `Codex Token Usage.app`
+3. If macOS blocks the app on first launch, right-click it and choose `Open`
+4. After launch, click the menu-bar icon to view token summaries
+
+For regular use, move `Codex Token Usage.app` into `/Applications`.
+
 Build a Windows executable:
 
 ```powershell
 powershell -ExecutionPolicy Bypass -File .\scripts\build_windows.ps1
 ```
+
+Windows build output:
+
+```text
+dist\CodexTokenUsage\
+```
+
+Use the Windows app:
+
+1. Open `dist\CodexTokenUsage\`
+2. Double-click `CodexTokenUsage.exe`
+3. After launch, click the tray icon to view token summaries
+
+The Windows build is currently a portable app directory rather than a one-click installer.
+
+## Using The App
+
+The desktop app reads local Codex data from `~/.codex` by default, so it only
+needs access to your existing local Codex session logs.
+
+Typical first-run flow:
+
+1. Start the packaged app from `dist/`
+2. Click the tray/menu-bar icon
+3. Press `Refresh` to scan local session logs and update the SQLite index
+4. Review the `24h`, `7d`, `30d`, and `累计` cards in the panel
+
+If you prefer the command line, you can refresh data before opening the app:
+
+```bash
+codex-token-menubar refresh --format json
+codex-token-menubar-ui
+```
+
+If the packaged app launches but shows no data, first confirm that local Codex
+sessions exist under `~/.codex/sessions` or `~/.codex/archived_sessions`, then
+use the `Refresh` action in the panel.
 
 ## Platform Notes
 
