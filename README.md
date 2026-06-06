@@ -98,6 +98,7 @@ macOS build output:
 
 ```text
 dist/Codex Token Usage.app
+dist/codex-token-menubar-macos.zip
 ```
 
 Use the macOS app:

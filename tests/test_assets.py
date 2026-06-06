@@ -25,5 +25,7 @@ def test_build_scripts_reference_custom_icons():
 
     assert "--icon" in macos_script
     assert "app_icon.icns" in macos_script
+    assert "codex-token-menubar-macos.zip" in macos_script
+    assert "ditto" in macos_script
     assert "--icon" in windows_script
     assert "app_icon.ico" in windows_script
